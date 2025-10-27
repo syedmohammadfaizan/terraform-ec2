@@ -1,0 +1,18 @@
+# Local .terraform directories
+.terraform/
+
+# Terraform state files
+*.tfstate
+*.tfstate.backup
+
+# Terraform lock file
+.terraform.lock.hcl
+
+# Private key files
+*.pem
+
+# Provider binaries
+*.exe
+
+# VS Code settings
+.vscode/
